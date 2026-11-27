@@ -13,6 +13,7 @@ Ensure your pull request adheres to the following guidelines:
 - If the submitted project is an open-source project on GitHub:
 	- It should have at least 20 stars.
 	- Link to the GitHub repo, not its website, is preferred.
+- Do not submit tools, resources, or companies created or operated by Russian creators or companies, as they are subject to international sanctions.
 - Keep descriptions short and simple but descriptive.
 	- The description should not be a marketing tagline.
 	- The description should not be a title case.
