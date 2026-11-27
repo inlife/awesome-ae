@@ -125,6 +125,12 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Command Frame](https://aescripts.com/command-frame/) - Free searchable command palette exposing over 1,300 After Effects actions, with custom keyboard shortcuts for layers, effects, presets, scripts, and plugin commands.
 - [Reach Pro](https://aescripts.com/reach/) - Search bar and bookmarking panel for quickly finding and launching commands, effects, presets, scripts, and expressions.
 - [RenderSmith](https://aescripts.com/rendersmith/) - Render management panel covering proxies, pre-renders, and final output with auto-versioning, auto-backup, and a quality guard mode.
+- [Keystone 3](https://aescripts.com/keystone/) - Keyframe and layer workflow toolkit covering value editing, anchor point placement, and layer ordering through a single panel.
+- [Text2Spreadsheet](https://aescripts.com/text2spreadsheet/) - Exports a project's text layers to a CSV or Excel spreadsheet for editing and reimports the changes back into the composition.
+- [Shy Bar](https://aescripts.com/shy-bar/) - Panel for filtering and hiding timeline layers by type or in/out point without pre-composing or manually toggling shy switches.
+- [Expression Alchemist](https://expressionalchemist.com) - Node-based editor that compiles connected math, vector, and procedural nodes into native After Effects expressions.
+- [MoTi](https://aescripts.com/moti/) - Generates entrance, emphasis, and outro animations from role-tagged layers and a chosen style, leaving editable layers and keyframes.
+- [AEP Version Updater](https://aescripts.com/aep-version-updater) - Batch-opens and resaves After Effects project files to update them to a newer project version across folders and subfolders.
 
 ## Plugins
 
@@ -178,6 +184,7 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Higgsfield for After Effects](https://higgsfield.ai/plugins/after-effects) - Panel for generating AI video and images, removing backgrounds, and upscaling footage without leaving the timeline.
 - [Projection 3D](https://aescripts.com/projection-3d/) - Camera projection mapping plugin that turns still images into navigable pseudo-3D scenes with match-moving and object removal tools.
 - [Totonoe Skin Retouch](https://fukudafukuo.github.io/totonoe/en/) - Skin retouching effect that detects skin by color, smooths it with an edge-preserving filter and restores fine texture, also available in Premiere Pro.
+- [Gaussian Splatting plugin by KIRI Engine](https://github.com/Kiri-Innovation/Gaussian-Splatting-plugin-by-KIRI-Engine) - Open-source plugin that imports .PLY Gaussian splat scans and renders them through native After Effects 3D cameras with depth of field.
 
 ## Software
 
@@ -190,6 +197,7 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [ae-mcp](https://github.com/p10q/ae-mcp) - Open-source MCP server that lets AI assistants control After Effects projects, layers, keyframes, and renders through a file-based bridge and CEP extension.
 - [Atom](https://tryatom.ai) - AI agent that writes expressions, ExtendScript, animations, and rigs in After Effects from natural-language prompts.
 - [mirAI](https://aescripts.com/mirai/) - MCP bridge that lets Claude, Cursor, and other AI agent tools control After Effects projects, layers, and renders directly.
+- [Sandbox](https://aescripts.com/sandbox/) - Extension that generates code-based animation in Three.js, GSAP, Pixi.js, or p5.js from text prompts and can export canvas interactions as keyframed null layers.
 
 ## Tutorials
 
