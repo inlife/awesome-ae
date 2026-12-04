@@ -131,6 +131,8 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Expression Alchemist](https://expressionalchemist.com) - Node-based editor that compiles connected math, vector, and procedural nodes into native After Effects expressions.
 - [MoTi](https://aescripts.com/moti/) - Generates entrance, emphasis, and outro animations from role-tagged layers and a chosen style, leaving editable layers and keyframes.
 - [AEP Version Updater](https://aescripts.com/aep-version-updater) - Batch-opens and resaves After Effects project files to update them to a newer project version across folders and subfolders.
+- [Script Sync](https://aescripts.com/script-sync/) - Keeps a team's scripts, expressions, presets, and CEP panels in one synced library backed by GitHub or a shared folder.
+- [Vortex](https://aescripts.com/vortex/) - Rigs shape layer points with bezier handle controls, pivots, and path-following followers using portable native expressions.
 
 ## Plugins
 
@@ -185,6 +187,8 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Projection 3D](https://aescripts.com/projection-3d/) - Camera projection mapping plugin that turns still images into navigable pseudo-3D scenes with match-moving and object removal tools.
 - [Totonoe Skin Retouch](https://fukudafukuo.github.io/totonoe/en/) - Skin retouching effect that detects skin by color, smooths it with an edge-preserving filter and restores fine texture, also available in Premiere Pro.
 - [Gaussian Splatting plugin by KIRI Engine](https://github.com/Kiri-Innovation/Gaussian-Splatting-plugin-by-KIRI-Engine) - Open-source plugin that imports .PLY Gaussian splat scans and renders them through native After Effects 3D cameras with depth of field.
+- [CenterLine](https://aescripts.com/centerline/) - Extracts single-pixel skeletal vector paths from raster artwork and converts them into native shape layers for write-on animation.
+- [drAEw](https://aescripts.com/draew/) - Draws and animates with pressure-sensitive vector brushes directly in the timeline, converting strokes into editable shape layers.
 
 ## Software
 
@@ -198,6 +202,8 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Atom](https://tryatom.ai) - AI agent that writes expressions, ExtendScript, animations, and rigs in After Effects from natural-language prompts.
 - [mirAI](https://aescripts.com/mirai/) - MCP bridge that lets Claude, Cursor, and other AI agent tools control After Effects projects, layers, and renders directly.
 - [Sandbox](https://aescripts.com/sandbox/) - Extension that generates code-based animation in Three.js, GSAP, Pixi.js, or p5.js from text prompts and can export canvas interactions as keyframed null layers.
+- [adb-mcp](https://github.com/mikechambers/adb-mcp) - Open-source MCP server that exposes After Effects and other Adobe apps to AI assistants through a CEP bridge and ExtendScript.
+- [Artlist AI Toolkit](https://artlist.io/plugins?editor=after-effects) - Panel for generating images, video, music, and voiceovers, reframing, and upscaling without leaving the After Effects timeline.
 
 ## Tutorials
 
