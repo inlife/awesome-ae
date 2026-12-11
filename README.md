@@ -133,6 +133,8 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [AEP Version Updater](https://aescripts.com/aep-version-updater) - Batch-opens and resaves After Effects project files to update them to a newer project version across folders and subfolders.
 - [Script Sync](https://aescripts.com/script-sync/) - Keeps a team's scripts, expressions, presets, and CEP panels in one synced library backed by GitHub or a shared folder.
 - [Vortex](https://aescripts.com/vortex/) - Rigs shape layer points with bezier handle controls, pivots, and path-following followers using portable native expressions.
+- [AE Actions](https://aescripts.com/ae-actions/) - Records, saves, and replays multi-step workflows as reusable action sets, with an optional AI mode that turns a natural-language description into a validated action set.
+- [COMP-O-RAMA](https://aescripts.com/comp-o-rama/) - Batch-creates compositions from saved presets or CSV-driven data with token-based naming, bulk property edits, and pre-send validation checks.
 
 ## Plugins
 
@@ -189,6 +191,8 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Gaussian Splatting plugin by KIRI Engine](https://github.com/Kiri-Innovation/Gaussian-Splatting-plugin-by-KIRI-Engine) - Open-source plugin that imports .PLY Gaussian splat scans and renders them through native After Effects 3D cameras with depth of field.
 - [CenterLine](https://aescripts.com/centerline/) - Extracts single-pixel skeletal vector paths from raster artwork and converts them into native shape layers for write-on animation.
 - [drAEw](https://aescripts.com/draew/) - Draws and animates with pressure-sensitive vector brushes directly in the timeline, converting strokes into editable shape layers.
+- [Weave](https://aescripts.com/weave-film-emulation-for-after-effects/) - Dockable film emulation panel adding halation, bloom, dust, sparkle, flicker, gate weave, and vignette that scale automatically to the source resolution.
+- [CineDream](https://cinedream.io/) - Native color grading plugin with on-image controls for exposure, skin tone, contrast, film color, and grain built on an ACES 2.0 color-managed pipeline.
 
 ## Software
 
@@ -204,6 +208,8 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Sandbox](https://aescripts.com/sandbox/) - Extension that generates code-based animation in Three.js, GSAP, Pixi.js, or p5.js from text prompts and can export canvas interactions as keyframed null layers.
 - [adb-mcp](https://github.com/mikechambers/adb-mcp) - Open-source MCP server that exposes After Effects and other Adobe apps to AI assistants through a CEP bridge and ExtendScript.
 - [Artlist AI Toolkit](https://artlist.io/plugins?editor=after-effects) - Panel for generating images, video, music, and voiceovers, reframing, and upscaling without leaving the After Effects timeline.
+- [Runway](https://runway.com/plugins/after-effects) - Free panel that brings Runway's AI video and image generation, editing, and extension tools into the After Effects timeline.
+- [mcp-aftereffects](https://github.com/kumoproductions/mcp-aftereffects) - Open-source MCP server that lets AI assistants inspect and edit After Effects compositions, layers, effects, and keyframes without installing a panel inside the application.
 
 ## Tutorials
 
