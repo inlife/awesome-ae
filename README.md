@@ -210,6 +210,7 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Artlist AI Toolkit](https://artlist.io/plugins?editor=after-effects) - Panel for generating images, video, music, and voiceovers, reframing, and upscaling without leaving the After Effects timeline.
 - [Runway](https://runway.com/plugins/after-effects) - Free panel that brings Runway's AI video and image generation, editing, and extension tools into the After Effects timeline.
 - [mcp-aftereffects](https://github.com/kumoproductions/mcp-aftereffects) - Open-source MCP server that lets AI assistants inspect and edit After Effects compositions, layers, effects, and keyframes without installing a panel inside the application.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source framework from HeyGen for building motion graphics in HTML, CSS and GSAP and rendering them to MP4, with agent skills so Claude Code or Codex can write the animation.
 
 ## Tutorials
 
