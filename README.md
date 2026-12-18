@@ -135,6 +135,7 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Vortex](https://aescripts.com/vortex/) - Rigs shape layer points with bezier handle controls, pivots, and path-following followers using portable native expressions.
 - [AE Actions](https://aescripts.com/ae-actions/) - Records, saves, and replays multi-step workflows as reusable action sets, with an optional AI mode that turns a natural-language description into a validated action set.
 - [COMP-O-RAMA](https://aescripts.com/comp-o-rama/) - Batch-creates compositions from saved presets or CSV-driven data with token-based naming, bulk property edits, and pre-send validation checks.
+- [AE Sheets](https://aescripts.com/ae-sheets/) - AI-powered localization extension that duplicates, translates, and restyles compositions across multiple languages with spreadsheet import and export.
 
 ## Plugins
 
@@ -193,6 +194,8 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [drAEw](https://aescripts.com/draew/) - Draws and animates with pressure-sensitive vector brushes directly in the timeline, converting strokes into editable shape layers.
 - [Weave](https://aescripts.com/weave-film-emulation-for-after-effects/) - Dockable film emulation panel adding halation, bloom, dust, sparkle, flicker, gate weave, and vignette that scale automatically to the source resolution.
 - [CineDream](https://cinedream.io/) - Native color grading plugin with on-image controls for exposure, skin tone, contrast, film color, and grain built on an ACES 2.0 color-managed pipeline.
+- [Ethera VDB](https://wildconstruct.com/ethera-vdb/) - Free native plugin that imports and GPU-renders OpenVDB volumetric fire, smoke, and cloud sequences through the composition's camera and lights.
+- [Atlas](https://aescripts.com/atlas/) - Dockable panel that builds animated real-world maps from free open data as native, editable layers, with offline world maps and MCP support for AI-assisted requests.
 
 ## Software
 
@@ -211,6 +214,8 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Runway](https://runway.com/plugins/after-effects) - Free panel that brings Runway's AI video and image generation, editing, and extension tools into the After Effects timeline.
 - [mcp-aftereffects](https://github.com/kumoproductions/mcp-aftereffects) - Open-source MCP server that lets AI assistants inspect and edit After Effects compositions, layers, effects, and keyframes without installing a panel inside the application.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source framework from HeyGen for building motion graphics in HTML, CSS and GSAP and rendering them to MP4, with agent skills so Claude Code or Codex can write the animation.
+- [Motion Dock](https://motionfun.net/motion-dock) - Free dockable panel bundling renaming, parenting, keyframe easing, text splitting, counters, and render export tools into one customizable workspace.
+- [after-effects-mcp](https://github.com/Dakkshin/after-effects-mcp) - Open-source MCP server that lets AI assistants control After Effects compositions, text, shapes, and layer properties through ExtendScript.
 
 ## Tutorials
 
