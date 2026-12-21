@@ -9,7 +9,7 @@ Ensure your pull request adheres to the following guidelines:
 	- `Add` not `add`
 - The suggestion should be in English.
 - Use the following format: `[Title](link) - Description.`
-- Additions should be added to the bottom of the relevant category.
+- Additions should be added to the bottom of the relevant category or subcategory.
 - If the submitted project is an open-source project on GitHub:
 	- It should have at least 20 stars.
 	- Link to the GitHub repo, not its website, is preferred.
