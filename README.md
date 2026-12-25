@@ -104,6 +104,8 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Squash & Stretch Pro](https://aescripts.com/squash-and-stretch-pro/) - Behavior-based animation assistant with handcrafted motion presets and an integrated sound effects library.
 - [Textue](https://tue.lol/textue) - Free text animation preset panel with 48 included presets, a motion preview on every card, and speed and spread dials added on apply.
 - [MoTi](https://aescripts.com/moti/) - Generates entrance, emphasis, and outro animations from role-tagged layers and a chosen style, leaving editable layers and keyframes.
+- [Keyframe Foley](https://aescripts.com/keyframe-foley/) - Detects keyframed scale, position, rotation, text, Trim Paths, and camera animation on selected layers and lays down synced Foley sound effects from a built-in library of 94 royalty-free sounds.
+- [Scatter3D](https://aescripts.com/scatter3d/) - Arranges particles or existing layers into 3D patterns such as spheres, coils, and DNA helixes, with a bake step that flattens the scatter into a 2D composition for Lottie export.
 
 ### Rigging
 
@@ -155,6 +157,7 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [RenderGarden](https://aescripts.com/rendergarden/) - Splits compositions into segments and renders them across multiple CPU cores or machines directly from the After Effects render queue for multi-threaded output.
 - [Renderly 2](https://madebyloop.co.uk/after-effects-scripts/renderly-2-after-effects) - Defines custom render sections within a composition and batch renders multiple comps with reusable output settings, bypassing the work area bar.
 - [RenderSmith](https://aescripts.com/rendersmith/) - Render management panel covering proxies, pre-renders, and final output with auto-versioning, auto-backup, and a quality guard mode.
+- [LAYERQ](https://aescripts.com/layerq/) - Saves layer visibility configurations as named sets per composition and batch renders every variation without manually duplicating comps or building a render queue.
 
 ### Toolkits & Launchers
 
@@ -165,6 +168,7 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Command Frame](https://aescripts.com/command-frame/) - Free searchable command palette exposing over 1,300 After Effects actions, with custom keyboard shortcuts for layers, effects, presets, scripts, and plugin commands.
 - [Reach Pro](https://aescripts.com/reach/) - Search bar and bookmarking panel for quickly finding and launching commands, effects, presets, scripts, and expressions.
 - [Keystone 3](https://aescripts.com/keystone/) - Keyframe and layer workflow toolkit covering value editing, anchor point placement, and layer ordering through a single panel.
+- [overdrive](https://aescripts.com/overdrive/) - Preview panel that keeps a pinned composition playing while you edit another, and shows a live hover preview of any composition tab.
 
 ### Scripting & Expressions
 
@@ -177,6 +181,7 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Expression Alchemist](https://expressionalchemist.com) - Node-based editor that compiles connected math, vector, and procedural nodes into native After Effects expressions.
 - [Script Sync](https://aescripts.com/script-sync/) - Keeps a team's scripts, expressions, presets, and CEP panels in one synced library backed by GitHub or a shared folder.
 - [AE Actions](https://aescripts.com/ae-actions/) - Records, saves, and replays multi-step workflows as reusable action sets, with an optional AI mode that turns a natural-language description into a validated action set.
+- [Claude Scripter](https://aescripts.com/claude-scripter/) - Generates, runs, and saves After Effects ExtendScript from plain-language prompts using Claude, ChatGPT, Gemini, Grok, or a local model.
 
 ## Plugins
 
@@ -207,6 +212,7 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Entropy](https://wildconstruct.com/products/entropy) - GPU-accelerated particle system plugin from Wild Construct, currently in public beta.
 - [Higgsfield for After Effects](https://higgsfield.ai/plugins/after-effects) - Panel for generating AI video and images, removing backgrounds, and upscaling footage without leaving the timeline.
 - [Atlas](https://aescripts.com/atlas/) - Dockable panel that builds animated real-world maps from free open data as native, editable layers, with offline world maps and MCP support for AI-assisted requests.
+- [Towersmith](https://aescripts.com/towersmith/) - Builds buildings and cities from plain shape layers using built-in styles or custom drawn shapes, with a live 3D preview and per-building taper and lean controls.
 
 ### Light & Optics
 
@@ -234,6 +240,7 @@ A curated list of awesome resources, plugins, scripts, tutorials, and more for A
 - [Yanobox Motype](https://www.yanobox.com/Motype/) - Text animation plugin distributed via FxFactory with 250+ presets for character-level 3D titles, light trails, and motion-painting effects.
 - [CenterLine](https://aescripts.com/centerline/) - Extracts single-pixel skeletal vector paths from raster artwork and converts them into native shape layers for write-on animation.
 - [drAEw](https://aescripts.com/draew/) - Draws and animates with pressure-sensitive vector brushes directly in the timeline, converting strokes into editable shape layers.
+- [VL_MaskOffsetFX](https://aescripts.com/vl-maskoffsetfx/) - Illustrator-style offset path effect that grows or shrinks masks, text, shapes, and footage alpha edges by an exact pixel amount and writes the result as editable masks.
 
 ### Animation & Deformation
 
